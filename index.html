@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selim Zengin Uygulamaları</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 50px;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .card-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 100%;
+      max-width: 450px;
+    }
+
+    .app-card {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+      background: rgba(255,255,255,0.2);
+    }
+
+    .app-icon {
+      font-size: 2rem;
+      margin-right: 15px;
+    }
+
+    @media (max-width: 500px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .app-card {
+        font-size: 1rem;
+        padding: 15px;
+      }
+      .app-icon {
+        font-size: 1.5rem;
+      }
+    }
+
+    /* Animasyonlu giriş */
+    .card-container {
+      animation: fadeIn 1s ease-out forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Selim Zengin Uygulamaları</h1>
+  <div class="card-container">
+    <a href="https://play.google.com/store/apps/details?id=com.realpuzzle.game" target="_blank" class="app-card">
+      <span class="app-icon">🧩</span> Puzzle Oyunu
+    </a>
+    <a href="https://play.google.com/store/apps/details?id=com.keydash.typingtest" target="_blank" class="app-card">
+      <span class="app-icon">⌨️</span> Yazma Testi Uygulaması
+    </a>
+  </div>
+</body>
+</html>
